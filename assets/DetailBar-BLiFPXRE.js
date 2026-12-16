@@ -1,1 +1,0 @@
-import{R as e,S as t,T as n,V as r,t as i}from"./_plugin-vue_export-helper-GmF2oCMA.js";var a={},o={class:`detail`},s={class:`text`};function c(i,a){return e(),n(`div`,o,[t(`span`,s,[r(i.$slots,`default`,{},void 0,!0)])])}var l=i(a,[[`render`,c],[`__scopeId`,`data-v-5fd58c40`]]);export{l as t};

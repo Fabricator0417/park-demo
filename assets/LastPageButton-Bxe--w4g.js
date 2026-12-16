@@ -1,0 +1,1 @@
+import{G as e,L as t,Y as n,it as r,t as i}from"./_plugin-vue_export-helper-D0ARktsI.js";var a=i(n({__name:`LastPageButton`,setup(n){let i=t();function a(){i.back()}return(t,n)=>(r(),e(`button`,{type:`button`,onClick:a},` 回上一頁 `))}}),[[`__scopeId`,`data-v-b2bc24b2`]]);export{a as t};

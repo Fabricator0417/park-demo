@@ -1,1 +1,0 @@
-import{R as e,T as t,_ as n,k as r,t as i}from"./_plugin-vue_export-helper-GmF2oCMA.js";var a=i(r({__name:`LastPageButton`,setup(r){let i=n();function a(){i.back()}return(n,r)=>(e(),t(`button`,{type:`button`,onClick:a},` 回上一頁 `))}}),[[`__scopeId`,`data-v-b2bc24b2`]]);export{a as t};
