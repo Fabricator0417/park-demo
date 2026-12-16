@@ -1,0 +1,1 @@
+import{G as e,it as t,st as n,t as r}from"./_plugin-vue_export-helper-D0ARktsI.js";var i={},a={class:`frame`};function o(r,i){return t(),e(`div`,a,[n(r.$slots,`default`,{},void 0,!0)])}var s=r(i,[[`render`,o],[`__scopeId`,`data-v-a7371f70`]]);export{s as t};
